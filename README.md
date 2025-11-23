@@ -1,6 +1,6 @@
 # C9 Spare Buttons Finder
 
-A Node.js tool for finding common spare button positions across multiple users in Symphony Communication's Cloud9 Financial Markets Voice SaaS communication platform.  The tool utilizes the C9 Management API.  It is assumed that a) you are an existing client of Symphony Communications, b) you have a valid API subscription,c) you have created the necessary API Key, Secret Key, and have whitelisted your API client egress public IPs.
+A Node.js tool for finding common spare button positions across multiple users in Symphony Communication's Cloud9 Financial Markets Voice SaaS platform.  The tool utilizes the C9 Management API.  It is assumed that a) you are an existing client of Symphony Communications, b) you have an active API subscription, c) you possess a valid API Key, Secret Key, and d) have correctly whitelisted your API client's egress public IP(s).
 
 ## Overview
 
